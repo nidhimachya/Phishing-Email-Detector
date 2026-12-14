@@ -311,6 +311,321 @@
       "llm_explanation": "PhishShield AI has completed its analysis. The message is classified as **PROMO** with a risk score of **30/100** (using fallback local heuristic).\n\n### Breakdown of Security Triggers:\n- **Missing Security Signatures**: The email does not contain valid SPF, DKIM, or DMARC authentication signatures. *(Confidence: 75%)*\n- **Promotional Content Detected**: The email contains marketing keywords commonly associated with newsletters or promotional campaigns. *(Confidence: 90%)*\n\n**Recommendation:** Do not submit any credentials or click links. Check with the sender via a trusted separate channel.",
       "raw_headers": {},
       "created_at": "2026-07-17T09:42:21.658Z"
+    },
+    {
+      "_id": "5b0135d5-b8fb-4c76-8181-00c6ded84969",
+      "user_id": null,
+      "email_subject": "Unknown Subject",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "explanation_tree": [
+        {
+          "reason": "Missing Security Signatures",
+          "detail": "The email does not contain valid SPF, DKIM, or DMARC authentication signatures.",
+          "confidence": 0.75
+        }
+      ],
+      "llm_explanation": "PhishShield AI has completed its analysis. The message is classified as **SAFE** with a risk score of **25/100** (using fallback local heuristic).\n\n### Breakdown of Security Triggers:\n- **Missing Security Signatures**: The email does not contain valid SPF, DKIM, or DMARC authentication signatures. *(Confidence: 75%)*\n\n**Recommendation:** Do not submit any credentials or click links. Check with the sender via a trusted separate channel.",
+      "raw_headers": {},
+      "created_at": "2026-12-02T18:03:40.386Z"
+    },
+    {
+      "_id": "cbbe3c51-52ec-48fb-a02f-06c8d6cdf06e",
+      "user_id": null,
+      "email_subject": "Unknown Subject",
+      "verdict": "PROMO",
+      "risk_score": 30,
+      "explanation_tree": [
+        {
+          "reason": "Missing Security Signatures",
+          "detail": "The email does not contain valid SPF, DKIM, or DMARC authentication signatures.",
+          "confidence": 0.75
+        },
+        {
+          "reason": "Promotional Content Detected",
+          "detail": "The email contains marketing keywords commonly associated with newsletters or promotional campaigns.",
+          "confidence": 0.9
+        }
+      ],
+      "llm_explanation": "PhishShield AI has completed its analysis. The message is classified as **PROMO** with a risk score of **30/100** (using fallback local heuristic).\n\n### Breakdown of Security Triggers:\n- **Missing Security Signatures**: The email does not contain valid SPF, DKIM, or DMARC authentication signatures. *(Confidence: 75%)*\n- **Promotional Content Detected**: The email contains marketing keywords commonly associated with newsletters or promotional campaigns. *(Confidence: 90%)*\n\n**Recommendation:** Do not submit any credentials or click links. Check with the sender via a trusted separate channel.",
+      "raw_headers": {},
+      "created_at": "2026-12-02T18:04:07.635Z"
+    },
+    {
+      "_id": "47a72144-714d-4707-9fb4-da72c5ee81a6",
+      "user_id": null,
+      "email_subject": "Unknown Subject",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "explanation_tree": [
+        {
+          "reason": "Missing Security Signatures",
+          "detail": "The email does not contain valid SPF, DKIM, or DMARC authentication signatures.",
+          "confidence": 0.75
+        }
+      ],
+      "llm_explanation": "PhishShield AI has completed its analysis. The message is classified as **SAFE** with a risk score of **25/100** (using fallback local heuristic).\n\n### Breakdown of Security Triggers:\n- **Missing Security Signatures**: The email does not contain valid SPF, DKIM, or DMARC authentication signatures. *(Confidence: 75%)*\n\n**Recommendation:** Do not submit any credentials or click links. Check with the sender via a trusted separate channel.",
+      "raw_headers": {},
+      "created_at": "2026-12-03T04:39:37.900Z"
+    },
+    {
+      "_id": "f8e9131b-8728-424c-b634-6bae18b73c30",
+      "user_id": null,
+      "email_subject": "Unknown Subject",
+      "verdict": "PROMO",
+      "risk_score": 30,
+      "explanation_tree": [
+        {
+          "reason": "Missing Security Signatures",
+          "detail": "The email does not contain valid SPF, DKIM, or DMARC authentication signatures.",
+          "confidence": 0.75
+        },
+        {
+          "reason": "Promotional Content Detected",
+          "detail": "The email contains marketing keywords commonly associated with newsletters or promotional campaigns.",
+          "confidence": 0.9
+        }
+      ],
+      "llm_explanation": "PhishShield AI has completed its analysis. The message is classified as **PROMO** with a risk score of **30/100** (using fallback local heuristic).\n\n### Breakdown of Security Triggers:\n- **Missing Security Signatures**: The email does not contain valid SPF, DKIM, or DMARC authentication signatures. *(Confidence: 75%)*\n- **Promotional Content Detected**: The email contains marketing keywords commonly associated with newsletters or promotional campaigns. *(Confidence: 90%)*\n\n**Recommendation:** Do not submit any credentials or click links. Check with the sender via a trusted separate channel.",
+      "raw_headers": {},
+      "created_at": "2026-12-03T04:40:52.848Z"
+    },
+    {
+      "_id": "728cc7a0-a12f-47e3-8e09-69052e9a3c96",
+      "user_id": null,
+      "email_subject": "Unknown Subject",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "explanation_tree": [
+        {
+          "reason": "Missing Security Signatures",
+          "detail": "The email does not contain valid SPF, DKIM, or DMARC authentication signatures.",
+          "confidence": 0.75
+        }
+      ],
+      "llm_explanation": "PhishShield AI has completed its analysis. The message is classified as **SAFE** with a risk score of **25/100** (using fallback local heuristic).\n\n### Breakdown of Security Triggers:\n- **Missing Security Signatures**: The email does not contain valid SPF, DKIM, or DMARC authentication signatures. *(Confidence: 75%)*\n\n**Recommendation:** Do not submit any credentials or click links. Check with the sender via a trusted separate channel.",
+      "raw_headers": {},
+      "created_at": "2026-12-03T04:41:14.557Z"
+    },
+    {
+      "_id": "72a0fe50-b657-44a2-8beb-0e847d622401",
+      "user_id": null,
+      "email_subject": "Unknown Subject",
+      "verdict": "PROMO",
+      "risk_score": 30,
+      "explanation_tree": [
+        {
+          "reason": "Missing Security Signatures",
+          "detail": "The email does not contain valid SPF, DKIM, or DMARC authentication signatures.",
+          "confidence": 0.75
+        },
+        {
+          "reason": "Promotional Content Detected",
+          "detail": "The email contains marketing keywords commonly associated with newsletters or promotional campaigns.",
+          "confidence": 0.9
+        }
+      ],
+      "llm_explanation": "PhishShield AI has completed its analysis. The message is classified as **PROMO** with a risk score of **30/100** (using fallback local heuristic).\n\n### Breakdown of Security Triggers:\n- **Missing Security Signatures**: The email does not contain valid SPF, DKIM, or DMARC authentication signatures. *(Confidence: 75%)*\n- **Promotional Content Detected**: The email contains marketing keywords commonly associated with newsletters or promotional campaigns. *(Confidence: 90%)*\n\n**Recommendation:** Do not submit any credentials or click links. Check with the sender via a trusted separate channel.",
+      "raw_headers": {},
+      "created_at": "2026-12-03T04:41:30.191Z"
+    },
+    {
+      "_id": "c5eca3ca-6761-4d00-8aef-ccd9d03eaa01",
+      "user_id": null,
+      "email_subject": "Unknown Subject",
+      "verdict": "PROMO",
+      "risk_score": 30,
+      "explanation_tree": [
+        {
+          "reason": "Missing Security Signatures",
+          "detail": "The email does not contain valid SPF, DKIM, or DMARC authentication signatures.",
+          "confidence": 0.75
+        },
+        {
+          "reason": "Promotional Content Detected",
+          "detail": "The email contains marketing keywords commonly associated with newsletters or promotional campaigns.",
+          "confidence": 0.9
+        }
+      ],
+      "llm_explanation": "PhishShield AI has completed its analysis. The message is classified as **PROMO** with a risk score of **30/100** (using fallback local heuristic).\n\n### Breakdown of Security Triggers:\n- **Missing Security Signatures**: The email does not contain valid SPF, DKIM, or DMARC authentication signatures. *(Confidence: 75%)*\n- **Promotional Content Detected**: The email contains marketing keywords commonly associated with newsletters or promotional campaigns. *(Confidence: 90%)*\n\n**Recommendation:** Do not submit any credentials or click links. Check with the sender via a trusted separate channel.",
+      "raw_headers": {},
+      "created_at": "2026-12-03T04:42:11.510Z"
+    },
+    {
+      "_id": "7f9fa48d-6202-43c6-a944-eb17ef1e66a7",
+      "user_id": null,
+      "email_subject": "Unknown Subject",
+      "verdict": "PROMO",
+      "risk_score": 30,
+      "explanation_tree": [
+        {
+          "reason": "Missing Security Signatures",
+          "detail": "The email does not contain valid SPF, DKIM, or DMARC authentication signatures.",
+          "confidence": 0.75
+        },
+        {
+          "reason": "Promotional Content Detected",
+          "detail": "The email contains marketing keywords commonly associated with newsletters or promotional campaigns.",
+          "confidence": 0.9
+        }
+      ],
+      "llm_explanation": "PhishShield AI has completed its analysis. The message is classified as **PROMO** with a risk score of **30/100** (using fallback local heuristic).\n\n### Breakdown of Security Triggers:\n- **Missing Security Signatures**: The email does not contain valid SPF, DKIM, or DMARC authentication signatures. *(Confidence: 75%)*\n- **Promotional Content Detected**: The email contains marketing keywords commonly associated with newsletters or promotional campaigns. *(Confidence: 90%)*\n\n**Recommendation:** Do not submit any credentials or click links. Check with the sender via a trusted separate channel.",
+      "raw_headers": {},
+      "created_at": "2026-12-03T04:42:22.787Z"
+    },
+    {
+      "_id": "f240d28f-437f-4df2-b0ba-dc4cead72248",
+      "user_id": null,
+      "email_subject": "Unknown Subject",
+      "verdict": "SUSPICIOUS",
+      "risk_score": 50,
+      "explanation_tree": [
+        {
+          "reason": "Urgency Language Detected",
+          "detail": "The email copy requests immediate action to avoid account restrictions or suspension.",
+          "confidence": 0.85
+        },
+        {
+          "reason": "Missing Security Signatures",
+          "detail": "The email does not contain valid SPF, DKIM, or DMARC authentication signatures.",
+          "confidence": 0.75
+        },
+        {
+          "reason": "Promotional Content Detected",
+          "detail": "The email contains marketing keywords commonly associated with newsletters or promotional campaigns.",
+          "confidence": 0.9
+        }
+      ],
+      "llm_explanation": "PhishShield AI has completed its analysis. The message is classified as **SUSPICIOUS** with a risk score of **50/100** (using fallback local heuristic).\n\n### Breakdown of Security Triggers:\n- **Urgency Language Detected**: The email copy requests immediate action to avoid account restrictions or suspension. *(Confidence: 85%)*\n- **Missing Security Signatures**: The email does not contain valid SPF, DKIM, or DMARC authentication signatures. *(Confidence: 75%)*\n- **Promotional Content Detected**: The email contains marketing keywords commonly associated with newsletters or promotional campaigns. *(Confidence: 90%)*\n\n**Recommendation:** Do not submit any credentials or click links. Check with the sender via a trusted separate channel.",
+      "raw_headers": {},
+      "created_at": "2026-12-03T04:42:45.232Z"
+    },
+    {
+      "_id": "08f79aa6-fa8d-435c-8775-18cf3c274c4b",
+      "user_id": null,
+      "email_subject": "Unknown Subject",
+      "verdict": "PROMO",
+      "risk_score": 30,
+      "explanation_tree": [
+        {
+          "reason": "Missing Security Signatures",
+          "detail": "The email does not contain valid SPF, DKIM, or DMARC authentication signatures.",
+          "confidence": 0.75
+        },
+        {
+          "reason": "Promotional Content Detected",
+          "detail": "The email contains marketing keywords commonly associated with newsletters or promotional campaigns.",
+          "confidence": 0.9
+        }
+      ],
+      "llm_explanation": "PhishShield AI has completed its analysis. The message is classified as **PROMO** with a risk score of **30/100** (using fallback local heuristic).\n\n### Breakdown of Security Triggers:\n- **Missing Security Signatures**: The email does not contain valid SPF, DKIM, or DMARC authentication signatures. *(Confidence: 75%)*\n- **Promotional Content Detected**: The email contains marketing keywords commonly associated with newsletters or promotional campaigns. *(Confidence: 90%)*\n\n**Recommendation:** Do not submit any credentials or click links. Check with the sender via a trusted separate channel.",
+      "raw_headers": {},
+      "created_at": "2026-12-03T05:45:31.845Z"
+    },
+    {
+      "_id": "2dfe01ca-ef00-4d4f-8823-1100946af084",
+      "user_id": null,
+      "email_subject": "Unknown Subject",
+      "verdict": "SUSPICIOUS",
+      "risk_score": 45,
+      "explanation_tree": [
+        {
+          "reason": "Urgency Language Detected",
+          "detail": "The email copy requests immediate action to avoid account restrictions or suspension.",
+          "confidence": 0.85
+        },
+        {
+          "reason": "Missing Security Signatures",
+          "detail": "The email does not contain valid SPF, DKIM, or DMARC authentication signatures.",
+          "confidence": 0.75
+        }
+      ],
+      "llm_explanation": "PhishShield AI has completed its analysis. The message is classified as **SUSPICIOUS** with a risk score of **45/100** (using fallback local heuristic).\n\n### Breakdown of Security Triggers:\n- **Urgency Language Detected**: The email copy requests immediate action to avoid account restrictions or suspension. *(Confidence: 85%)*\n- **Missing Security Signatures**: The email does not contain valid SPF, DKIM, or DMARC authentication signatures. *(Confidence: 75%)*\n\n**Recommendation:** Do not submit any credentials or click links. Check with the sender via a trusted separate channel.",
+      "raw_headers": {},
+      "created_at": "2026-12-03T10:20:17.568Z"
+    },
+    {
+      "_id": "35b45b83-a178-45a7-8f13-37d70db9d5d2",
+      "user_id": null,
+      "email_subject": "Unknown Subject",
+      "verdict": "PROMO",
+      "risk_score": 30,
+      "explanation_tree": [
+        {
+          "reason": "Missing Security Signatures",
+          "detail": "The email does not contain valid SPF, DKIM, or DMARC authentication signatures.",
+          "confidence": 0.75
+        },
+        {
+          "reason": "Promotional Content Detected",
+          "detail": "The email contains marketing keywords commonly associated with newsletters or promotional campaigns.",
+          "confidence": 0.9
+        }
+      ],
+      "llm_explanation": "PhishShield AI has completed its analysis. The message is classified as **PROMO** with a risk score of **30/100** (using fallback local heuristic).\n\n### Breakdown of Security Triggers:\n- **Missing Security Signatures**: The email does not contain valid SPF, DKIM, or DMARC authentication signatures. *(Confidence: 75%)*\n- **Promotional Content Detected**: The email contains marketing keywords commonly associated with newsletters or promotional campaigns. *(Confidence: 90%)*\n\n**Recommendation:** Do not submit any credentials or click links. Check with the sender via a trusted separate channel.",
+      "raw_headers": {},
+      "created_at": "2026-12-03T11:15:08.854Z"
+    },
+    {
+      "_id": "994aa0d9-2dab-44fc-93e5-b4f3547186c9",
+      "user_id": null,
+      "email_subject": "Unknown Subject",
+      "verdict": "PROMO",
+      "risk_score": 30,
+      "explanation_tree": [
+        {
+          "reason": "Missing Security Signatures",
+          "detail": "The email does not contain valid SPF, DKIM, or DMARC authentication signatures.",
+          "confidence": 0.75
+        },
+        {
+          "reason": "Promotional Content Detected",
+          "detail": "The email contains marketing keywords commonly associated with newsletters or promotional campaigns.",
+          "confidence": 0.9
+        }
+      ],
+      "llm_explanation": "PhishShield AI has completed its analysis. The message is classified as **PROMO** with a risk score of **30/100** (using fallback local heuristic).\n\n### Breakdown of Security Triggers:\n- **Missing Security Signatures**: The email does not contain valid SPF, DKIM, or DMARC authentication signatures. *(Confidence: 75%)*\n- **Promotional Content Detected**: The email contains marketing keywords commonly associated with newsletters or promotional campaigns. *(Confidence: 90%)*\n\n**Recommendation:** Do not submit any credentials or click links. Check with the sender via a trusted separate channel.",
+      "raw_headers": {},
+      "created_at": "2026-12-03T11:19:50.340Z"
+    },
+    {
+      "_id": "304961dc-f4b6-49ff-97d8-78e51ebf9178",
+      "user_id": null,
+      "email_subject": "Unknown Subject",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "explanation_tree": [
+        {
+          "reason": "Missing Security Signatures",
+          "detail": "The email does not contain valid SPF, DKIM, or DMARC authentication signatures.",
+          "confidence": 0.75
+        }
+      ],
+      "llm_explanation": "PhishShield AI has completed its analysis. The message is classified as **SAFE** with a risk score of **25/100** (using fallback local heuristic).\n\n### Breakdown of Security Triggers:\n- **Missing Security Signatures**: The email does not contain valid SPF, DKIM, or DMARC authentication signatures. *(Confidence: 75%)*\n\n**Recommendation:** Do not submit any credentials or click links. Check with the sender via a trusted separate channel.",
+      "raw_headers": {},
+      "created_at": "2026-12-03T11:22:14.173Z"
+    },
+    {
+      "_id": "eca1e98d-e440-4b96-8dd0-cfd925487174",
+      "user_id": null,
+      "email_subject": "Unknown Subject",
+      "verdict": "PROMO",
+      "risk_score": 30,
+      "explanation_tree": [
+        {
+          "reason": "Missing Security Signatures",
+          "detail": "The email does not contain valid SPF, DKIM, or DMARC authentication signatures.",
+          "confidence": 0.75
+        },
+        {
+          "reason": "Promotional Content Detected",
+          "detail": "The email contains marketing keywords commonly associated with newsletters or promotional campaigns.",
+          "confidence": 0.9
+        }
+      ],
+      "llm_explanation": "PhishShield AI has completed its analysis. The message is classified as **PROMO** with a risk score of **30/100** (using fallback local heuristic).\n\n### Breakdown of Security Triggers:\n- **Missing Security Signatures**: The email does not contain valid SPF, DKIM, or DMARC authentication signatures. *(Confidence: 75%)*\n- **Promotional Content Detected**: The email contains marketing keywords commonly associated with newsletters or promotional campaigns. *(Confidence: 90%)*\n\n**Recommendation:** Do not submit any credentials or click links. Check with the sender via a trusted separate channel.",
+      "raw_headers": {},
+      "created_at": "2026-12-03T11:22:38.100Z"
     }
   ]
 }
